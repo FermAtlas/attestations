@@ -27,7 +27,7 @@ what a record means and how to repeat the check behind one.
 
 A public repository in the form the Palomar registry accepts: a statement file, a comparator
 file, `formalization.yaml`, a licence, and a pinned Lean toolchain. The
-[palomar-agent-template](https://github.com/theoremradar/palomar-agent-template) produces that
+[palomar-agent-template](https://github.com/FermAtlas/palomar-agent-template) produces that
 form. The commit must be on the repository's default branch, and a fork is not checked unless a
 maintainer allows it.
 
